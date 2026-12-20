@@ -1,0 +1,10 @@
+{
+  "valid": true,
+  "key_id": "local-sample-key",
+  "receipt_id": "rcpt_f3d8f90f691d476785d7936b",
+  "decision": "match",
+  "screened_at_utc": "2026-12-20T13:50:35.917Z",
+  "query_hash_sha256": "ba44501b7b0cb8e6af3b0c1a8d73021aaaca7a9f31393172a30a584eefd95fb3",
+  "match_count": 1,
+  "issuer": "Orbitech LLC ClearScreen"
+}

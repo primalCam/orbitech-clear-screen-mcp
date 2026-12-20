@@ -1,0 +1,335 @@
+{
+  "total_screened": 3,
+  "summary": {
+    "clear": 1,
+    "review": 0,
+    "match": 2
+  },
+  "results": [
+    {
+      "index": 0,
+      "query": {
+        "name": "Lazarus Group"
+      },
+      "decision": "match",
+      "match_count": 1,
+      "top_score": 1,
+      "matches": [
+        {
+          "entity_id": "ofac_sdn:27307",
+          "source_id": "ofac_sdn",
+          "source_uid": "27307",
+          "entity_type": "crypto",
+          "primary_name": "LAZARUS GROUP",
+          "aliases": [],
+          "programs": [
+            "DPRK3"
+          ],
+          "countries": [
+            "Korea, North"
+          ],
+          "identifiers": [],
+          "crypto_addresses": [
+            "0x098B716B8Aaf21512996dC57EB0615e2383E2f96",
+            "0xa0e1c89Ef1a489c9C7dE96311eD5Ce5D32c20E4B",
+            "0x3Cffd56B47B7b41c56258D9C7731ABaDc360E073",
+            "0x53b6936513e738f44FB50d2b9476730C0Ab3Bfc1",
+            "0x35fB6f6DB4fb05e6A4cE86f2C93691425626d4b1",
+            "0xF7B31119c2682c88d88D455dBb9d5932c65Cf1bE",
+            "0x3e37627dEAA754090fBFbb8bd226c1CE66D255e9",
+            "0x08723392Ed15743cc38513C4925f5e6be5c17243"
+          ],
+          "remarks": "Digital Currency Address - ETH 0x098B716B8Aaf21512996dC57EB0615e2383E2f96; alt. Digital Currency Address - ETH 0xa0e1c89Ef1a489c9C7dE96311eD5Ce5D32c20E4B; alt. Digital Currency Address - ETH 0x3Cffd56B47B7b41c56258D9C7731ABaDc360E073; alt. Digital Currency Address - ETH 0x53b6936513e738f44FB50d2b9476730C0Ab3Bfc1; alt. Digital Currency Address - ETH 0x35fB6f6DB4fb05e6A4cE86f2C93691425626d4b1; alt. Digital Currency Address - ETH 0xF7B31119c2682c88d88D455dBb9d5932c65Cf1bE; alt. Digital Currency Address - ETH 0x3e37627dEAA754090fBFbb8bd226c1CE66D255e9; alt. Digital Currency Address - ETH 0x0872339",
+          "score": 1,
+          "match_level": "exact",
+          "breakdown": {
+            "matched_name": "LAZARUS GROUP",
+            "matched_via": "exact_name",
+            "jaro_winkler": 1,
+            "token_overlap": 1,
+            "phonetic_match": 1,
+            "exact_identifier": false,
+            "exact_crypto": false,
+            "country_boost": 0,
+            "dob_boost": 0,
+            "entity_type_adjustment": 0
+          }
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "query": {
+        "name": "Totally Clean Bakery Inc"
+      },
+      "decision": "clear",
+      "match_count": 0,
+      "top_score": 0,
+      "matches": []
+    },
+    {
+      "index": 2,
+      "query": {
+        "name": "Bank Rossiya",
+        "entity_type": "entity"
+      },
+      "decision": "match",
+      "match_count": 5,
+      "top_score": 1,
+      "matches": [
+        {
+          "entity_id": "ofac_sdn:16681",
+          "source_id": "ofac_sdn",
+          "source_uid": "16681",
+          "entity_type": "entity",
+          "primary_name": "BANK ROSSIYA",
+          "aliases": [
+            "AKTSIONERNY BANK RUSSIAN FEDERATION",
+            "AB ROSSIYA, OAO",
+            "OTKRYTOE AKTSIONERNOE OBSHCHESTVO AKTSIONERNY BANK ROSSIYA"
+          ],
+          "programs": [
+            "UKRAINE-EO13661"
+          ],
+          "countries": [
+            "Russia"
+          ],
+          "identifiers": [
+            "7831000122",
+            "ROSYRU2P"
+          ],
+          "crypto_addresses": [],
+          "remarks": "SWIFT/BIC ROSYRU2P; Website www.abr.ru; Email Address bank@abr.ru; Secondary sanctions risk: Ukraine-/Russia-Related Sanctions Regulations, 31 CFR 589.201 and/or 589.209; Registration ID 1027800000084 (Russia); Tax ID No. 7831000122 (Russia); Government Gazette Number 09804148 (Russia).",
+          "score": 1,
+          "match_level": "exact",
+          "breakdown": {
+            "matched_name": "BANK ROSSIYA",
+            "matched_via": "exact_name",
+            "jaro_winkler": 1,
+            "token_overlap": 1,
+            "phonetic_match": 1,
+            "exact_identifier": false,
+            "exact_crypto": false,
+            "country_boost": 0,
+            "dob_boost": 0,
+            "entity_type_adjustment": 0.02
+          }
+        },
+        {
+          "entity_id": "uk_fcdo_ofsi:RUS0232",
+          "source_id": "uk_fcdo_ofsi",
+          "source_uid": "RUS0232",
+          "entity_type": "entity",
+          "primary_name": "Russia Bank",
+          "aliases": [],
+          "programs": [
+            "The Russia (Sanctions) (EU Exit) Regulations 2019"
+          ],
+          "countries": [
+            "Russia"
+          ],
+          "identifiers": [
+            "14177"
+          ],
+          "crypto_addresses": [],
+          "remarks": "The prohibition on correspondent banking relationships and processing payments was imposed on 15/12/2023. The Director Disqualification Sanction was imposed on 09/04/2025.",
+          "score": 0.9624,
+          "match_level": "high",
+          "breakdown": {
+            "matched_name": "Russia Bank",
+            "matched_via": "fuzzy_name",
+            "jaro_winkler": 0.9485,
+            "token_overlap": 0.914,
+            "phonetic_match": 1,
+            "exact_identifier": false,
+            "exact_crypto": false,
+            "country_boost": 0,
+            "dob_boost": 0,
+            "entity_type_adjustment": 0.02
+          }
+        },
+        {
+          "entity_id": "ofac_cons:31695",
+          "source_id": "ofac_cons",
+          "source_uid": "31695",
+          "entity_type": "entity",
+          "primary_name": "CENTRAL BANK OF THE RUSSIAN FEDERATION",
+          "aliases": [
+            "BANK ROSSI, FEDERAL STATE BUDGETARY INSTITUTION",
+            "BANK OF RUSSIA",
+            "BANK OF RUSSIA, CENTRAL BANK",
+            "TSENTRALNY BANK ROSSISKOI FEDERATSII",
+            "CENTRAL BANK OF RUSSIA"
+          ],
+          "programs": [
+            "RUSSIA-EO14024"
+          ],
+          "countries": [
+            "Russia"
+          ],
+          "identifiers": [
+            "CBRFRUMM"
+          ],
+          "crypto_addresses": [],
+          "remarks": "SWIFT/BIC CBRFRUMM; Website www.cbr.ru; Organization Established Date 13 Jul 1990; Organization Type: Central banking; Target Type Government Entity; Executive Order 14024 Directive Information - For more information on directives, please visit the following link: https://home.treasury.gov/policy-issues/financial-sanctions/sanctions-programs-and-country-information/russian-harmful-foreign-activities-sanctions#directives; Executive Order 14024 Directive Information Subject to Directive 1a - As of the effective date, participation in the secondary market for ruble or non-ruble denominated bonds ",
+          "score": 0.9064,
+          "match_level": "high",
+          "breakdown": {
+            "matched_name": "BANK OF RUSSIA",
+            "matched_via": "fuzzy_alias",
+            "jaro_winkler": 0.9223,
+            "token_overlap": 0.8409,
+            "phonetic_match": 0.9,
+            "exact_identifier": false,
+            "exact_crypto": false,
+            "country_boost": 0,
+            "dob_boost": 0,
+            "entity_type_adjustment": 0.02
+          }
+        },
+        {
+          "entity_id": "ofac_sdn:51760",
+          "source_id": "ofac_sdn",
+          "source_uid": "51760",
+          "entity_type": "entity",
+          "primary_name": "ROSSITA BANK",
+          "aliases": [
+            "RUSSITA BANK",
+            "RUSSITABANK LTD"
+          ],
+          "programs": [
+            "RUSSIA-EO14024"
+          ],
+          "countries": [
+            "Russia"
+          ],
+          "identifiers": [
+            "7730067441",
+            "RICIRUMM",
+            "1027739254036"
+          ],
+          "crypto_addresses": [],
+          "remarks": "SWIFT/BIC RICIRUMM; Website www.russitabank.ru; Secondary sanctions risk: See Section 11 of Executive Order 14024.; Target Type Financial Institution; Tax ID No. 7730067441 (Russia); Legal Entity Number 253400D9TTHM66P87109; Registration Number 1027739254036 (Russia).",
+          "score": 0.9035,
+          "match_level": "high",
+          "breakdown": {
+            "matched_name": "ROSSITA BANK",
+            "matched_via": "fuzzy_name",
+            "jaro_winkler": 0.9667,
+            "token_overlap": 0.9337,
+            "phonetic_match": 0.5,
+            "exact_identifier": false,
+            "exact_crypto": false,
+            "country_boost": 0,
+            "dob_boost": 0,
+            "entity_type_adjustment": 0.02
+          }
+        },
+        {
+          "entity_id": "ofac_sdn:34538",
+          "source_id": "ofac_sdn",
+          "source_uid": "34538",
+          "entity_type": "entity",
+          "primary_name": "VIETNAM-RUSSIA JOINT VENTURE BANK",
+          "aliases": [
+            "NGAN HANG LIEN DOANH VIET- NGA"
+          ],
+          "programs": [
+            "RUSSIA-EO14024"
+          ],
+          "countries": [
+            "Vietnam"
+          ],
+          "identifiers": [
+            "VRBAVNVX",
+            "0102100878"
+          ],
+          "crypto_addresses": [],
+          "remarks": "SWIFT/BIC VRBAVNVX; Website vrbank.com.vn/en; Secondary sanctions risk: See Section 11 of Executive Order 14024.; Target Type Financial Institution; Registration Number 0102100878 (Vietnam); Linked To: VTB BANK PUBLIC JOINT STOCK COMPANY.",
+          "score": 0.8575,
+          "match_level": "review",
+          "breakdown": {
+            "matched_name": "VIETNAM-RUSSIA JOINT VENTURE BANK",
+            "matched_via": "phonetic",
+            "jaro_winkler": 0.8136,
+            "token_overlap": 0.8409,
+            "phonetic_match": 0.9,
+            "exact_identifier": false,
+            "exact_crypto": false,
+            "country_boost": 0,
+            "dob_boost": 0,
+            "entity_type_adjustment": 0.02
+          }
+        }
+      ]
+    }
+  ],
+  "dataset_versions": {
+    "ofac_cons": {
+      "version_hash": "e4a52a59fa6ed20cdc675ea4837b860825ec83d841862045a8aaf2569b22460b",
+      "record_count": 486,
+      "last_synced_at": "2026-12-20T13:28:00.000Z"
+    },
+    "ofac_sdn": {
+      "version_hash": "cd03dc08f99f903580930fb82ee142ff0ec9279a4fa85cc163bf5c5010db3228",
+      "record_count": 19635,
+      "last_synced_at": "2026-12-20T13:28:00.000Z"
+    },
+    "uk_fcdo_ofsi": {
+      "version_hash": "030c12f7c11056f961d13b039f7b5a2570bd9e13f6ba6c538b8fe3bb4e18007a",
+      "record_count": 6479,
+      "last_synced_at": "2026-12-20T13:28:00.000Z"
+    },
+    "un_sc": {
+      "version_hash": "0469c9fccb72ab53b9b5acb2197ca191f7e8d732295350ac7180391491c02538",
+      "record_count": 1008,
+      "last_synced_at": "2026-12-20T13:28:00.000Z"
+    },
+    "us_bis_csl": {
+      "version_hash": "1d9d39a495d8b1d6d42acf0f35bbc26d93aa6bc9331c342cac22510a6d02fba4",
+      "record_count": 6265,
+      "last_synced_at": "2026-12-20T13:28:00.000Z"
+    }
+  },
+  "audit_receipt": {
+    "receipt_id": "rcpt_b_c2db789ecdd1427396994d",
+    "issuer": "Orbitech LLC ClearScreen",
+    "schema_version": "1.0",
+    "screened_at_utc": "2026-12-20T13:50:36.031Z",
+    "query_hash_sha256": "59b1aed1a444c9e5e87197fae7274dd492eec50148f27986e3a1c2211df81e1e",
+    "dataset_versions": {
+      "ofac_cons": {
+        "version_hash": "e4a52a59fa6ed20cdc675ea4837b860825ec83d841862045a8aaf2569b22460b",
+        "record_count": 486,
+        "last_synced_at": "2026-12-20T13:28:00.000Z"
+      },
+      "ofac_sdn": {
+        "version_hash": "cd03dc08f99f903580930fb82ee142ff0ec9279a4fa85cc163bf5c5010db3228",
+        "record_count": 19635,
+        "last_synced_at": "2026-12-20T13:28:00.000Z"
+      },
+      "uk_fcdo_ofsi": {
+        "version_hash": "030c12f7c11056f961d13b039f7b5a2570bd9e13f6ba6c538b8fe3bb4e18007a",
+        "record_count": 6479,
+        "last_synced_at": "2026-12-20T13:28:00.000Z"
+      },
+      "un_sc": {
+        "version_hash": "0469c9fccb72ab53b9b5acb2197ca191f7e8d732295350ac7180391491c02538",
+        "record_count": 1008,
+        "last_synced_at": "2026-12-20T13:28:00.000Z"
+      },
+      "us_bis_csl": {
+        "version_hash": "1d9d39a495d8b1d6d42acf0f35bbc26d93aa6bc9331c342cac22510a6d02fba4",
+        "record_count": 6265,
+        "last_synced_at": "2026-12-20T13:28:00.000Z"
+      }
+    },
+    "match_count": 6,
+    "top_score": 1,
+    "decision": "match",
+    "entity_count": 3,
+    "key_id": "local-sample-key",
+    "signature_ed25519_b64url": "FcL8gBWqs7nQG4JvHkG_KKk4dlu2s_hFNqIgz9Dv-FvIyetne2nJUNUlSQw3nU6nTdxgDeDM6YnYZ-CMELR4AQ",
+    "jwks_url": "https://api.orbitechllc.com/.well-known/clear-screen-jwks.json"
+  }
+}

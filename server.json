@@ -1,0 +1,71 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "com.orbitechllc/clear-screen",
+  "title": "Orbitech ClearScreen — Multi-Jurisdiction Sanctions & Exclusions MCP Server",
+  "description": "Multi-jurisdiction sanctions & exclusions screening MCP with Ed25519 signed audit receipts.",
+  "version": "1.0.0",
+  "websiteUrl": "https://api.orbitechllc.com/clear-screen",
+  "vendor": {
+    "name": "Orbitech LLC",
+    "url": "https://orbitechllc.com",
+    "legalUrl": "https://legal.orbitechllc.com",
+    "address": "1250 Western Blvd, Ste L2 #423, Jacksonville, NC 28546"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.orbitechllc.com/mcp/clear-screen",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Paid Orbitech API key: Bearer orb_live_...",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "pricing": {
+    "model": "paid-prepaid-or-metered",
+    "currency": "USD",
+    "packs": [
+      {
+        "name": "Starter",
+        "price_usd": 29,
+        "calls": 1000,
+        "url": "https://api.orbitechllc.com/buy/clear-screen/starter"
+      },
+      {
+        "name": "Pro",
+        "price_usd": 99,
+        "calls": 5000,
+        "url": "https://api.orbitechllc.com/buy/clear-screen/pro"
+      },
+      {
+        "name": "Scale",
+        "price_usd": 299,
+        "calls": 20000,
+        "url": "https://api.orbitechllc.com/buy/clear-screen/scale"
+      }
+    ]
+  },
+  "jwks_url": "https://api.orbitechllc.com/.well-known/clear-screen-jwks.json",
+  "tools": [
+    {
+      "name": "sanctions_screen",
+      "description": "Screen a single person, company, vessel, aircraft, or crypto address against US OFAC SDN/Consolidated, US BIS/DDTC CSL, UN Security Council, and UK FCDO/OFSI watchlists, returning ranked explainable matches and an Ed25519 cryptographically signed audit receipt."
+    },
+    {
+      "name": "sanctions_batch_screen",
+      "description": "Screen up to 50 entities in one atomic request (charges 1 credit per entity screened) against all official watchlists, returning per-entity matches, summary counts, and an Ed25519 signed batch audit receipt."
+    },
+    {
+      "name": "sanctions_verify_receipt",
+      "description": "Cryptographically verify any ClearScreen Ed25519 compliance audit receipt against Orbitech LLC's published Ed25519 public key."
+    },
+    {
+      "name": "sanctions_sources",
+      "description": "Return live dataset freshness, official government feed URLs, record counts, and SHA-256 version hashes for all ClearScreen watchlists."
+    }
+  ]
+}

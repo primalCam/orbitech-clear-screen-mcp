@@ -1,0 +1,225 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Orbitech ClearScreen — Multi-Jurisdiction Sanctions & Exclusions API",
+    "version": "1.0.0",
+    "description": "Deterministic multi-jurisdiction sanctions, denied-party & exclusions screening API + Streamable HTTP MCP server across US OFAC SDN/Consolidated, US Commerce BIS/DDTC CSL, UN Security Council, and UK FCDO/OFSI watchlists, with Ed25519 cryptographically signed compliance audit receipts.",
+    "contact": {
+      "name": "Orbitech LLC",
+      "url": "https://orbitechllc.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://api.orbitechllc.com",
+      "description": "Production API Gateway"
+    }
+  ],
+  "security": [
+    {
+      "bearerAuth": []
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "description": "Paid Orbitech API key (orb_live_...) purchased via Stripe Checkout."
+      }
+    }
+  },
+  "paths": {
+    "/v1/clear-screen/screen": {
+      "post": {
+        "operationId": "sanctions_screen",
+        "summary": "Screen a single entity, individual, vessel, aircraft, or crypto address",
+        "description": "Charges 1 credit. Returns ranked explainable matches and an Ed25519 signed compliance audit receipt.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "entity_type": {
+                    "type": "string",
+                    "enum": [
+                      "individual",
+                      "entity",
+                      "vessel",
+                      "aircraft",
+                      "crypto"
+                    ]
+                  },
+                  "country": {
+                    "type": "string"
+                  },
+                  "date_of_birth": {
+                    "type": "string"
+                  },
+                  "identifiers": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "crypto_address": {
+                    "type": "string"
+                  },
+                  "sources": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "enum": [
+                        "ofac_sdn",
+                        "ofac_cons",
+                        "us_bis_csl",
+                        "un_sc",
+                        "uk_fcdo_ofsi"
+                      ]
+                    }
+                  },
+                  "min_score": {
+                    "type": "number",
+                    "default": 0.8,
+                    "minimum": 0.5,
+                    "maximum": 1
+                  },
+                  "max_results": {
+                    "type": "integer",
+                    "default": 10,
+                    "minimum": 1,
+                    "maximum": 50
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Screening result with Ed25519 signed audit_receipt"
+          },
+          "402": {
+            "description": "Payment Required — valid orb_live_ API key with credits needed"
+          }
+        }
+      }
+    },
+    "/v1/clear-screen/batch": {
+      "post": {
+        "operationId": "sanctions_batch_screen",
+        "summary": "Batch screen up to 50 entities in one atomic request",
+        "description": "Charges 1 credit per entity screened (atomic deduction). Returns per-entity matches and a signed batch audit receipt.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "entities"
+                ],
+                "properties": {
+                  "entities": {
+                    "type": "array",
+                    "minItems": 1,
+                    "maxItems": 50,
+                    "items": {
+                      "type": "object"
+                    }
+                  },
+                  "sources": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "min_score": {
+                    "type": "number",
+                    "default": 0.8
+                  },
+                  "max_results_per_entity": {
+                    "type": "integer",
+                    "default": 5
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Batch screening result with Ed25519 signed audit_receipt"
+          },
+          "402": {
+            "description": "Payment Required"
+          }
+        }
+      }
+    },
+    "/v1/clear-screen/verify-receipt": {
+      "post": {
+        "operationId": "sanctions_verify_receipt",
+        "summary": "Cryptographically verify a ClearScreen Ed25519 audit receipt",
+        "description": "Verifies Ed25519 signature & payload integrity against Orbitech LLC's published JWKS public key. Receipts can also be verified offline via GET /.well-known/clear-screen-jwks.json.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "audit_receipt"
+                ],
+                "properties": {
+                  "audit_receipt": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Verification outcome { valid, key_id, receipt_id, decision, screened_at_utc }"
+          },
+          "402": {
+            "description": "Payment Required"
+          }
+        }
+      }
+    },
+    "/v1/clear-screen/sources": {
+      "get": {
+        "operationId": "sanctions_sources",
+        "summary": "Return live watchlist dataset freshness, official URLs, record counts & SHA-256 version hashes",
+        "responses": {
+          "200": {
+            "description": "Dataset inventory from live D1 watchlist store"
+          },
+          "402": {
+            "description": "Payment Required"
+          }
+        }
+      }
+    },
+    "/.well-known/clear-screen-jwks.json": {
+      "get": {
+        "operationId": "clear_screen_jwks",
+        "summary": "Public Ed25519 JWKS for offline cryptographic verification of ClearScreen audit receipts",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "RFC 8037 OKP Ed25519 JWKS"
+          }
+        }
+      }
+    }
+  }
+}

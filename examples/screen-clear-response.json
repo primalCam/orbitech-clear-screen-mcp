@@ -1,0 +1,78 @@
+{
+  "query": {
+    "name": "Orbitech Software Solutions LLC",
+    "normalized_name": "ORBITECH SOFTWARE SOLUTIONS",
+    "min_score": 0.8
+  },
+  "decision": "clear",
+  "match_count": 0,
+  "top_score": 0,
+  "matches": [],
+  "dataset_versions": {
+    "ofac_cons": {
+      "version_hash": "e4a52a59fa6ed20cdc675ea4837b860825ec83d841862045a8aaf2569b22460b",
+      "record_count": 486,
+      "last_synced_at": "2026-12-20T13:28:00.000Z"
+    },
+    "ofac_sdn": {
+      "version_hash": "cd03dc08f99f903580930fb82ee142ff0ec9279a4fa85cc163bf5c5010db3228",
+      "record_count": 19635,
+      "last_synced_at": "2026-12-20T13:28:00.000Z"
+    },
+    "uk_fcdo_ofsi": {
+      "version_hash": "030c12f7c11056f961d13b039f7b5a2570bd9e13f6ba6c538b8fe3bb4e18007a",
+      "record_count": 6479,
+      "last_synced_at": "2026-12-20T13:28:00.000Z"
+    },
+    "un_sc": {
+      "version_hash": "0469c9fccb72ab53b9b5acb2197ca191f7e8d732295350ac7180391491c02538",
+      "record_count": 1008,
+      "last_synced_at": "2026-12-20T13:28:00.000Z"
+    },
+    "us_bis_csl": {
+      "version_hash": "1d9d39a495d8b1d6d42acf0f35bbc26d93aa6bc9331c342cac22510a6d02fba4",
+      "record_count": 6265,
+      "last_synced_at": "2026-12-20T13:28:00.000Z"
+    }
+  },
+  "audit_receipt": {
+    "receipt_id": "rcpt_3fc51815cf0d479695193e08",
+    "issuer": "Orbitech LLC ClearScreen",
+    "schema_version": "1.0",
+    "screened_at_utc": "2026-12-20T13:50:35.941Z",
+    "query_hash_sha256": "dce3a97b30a027224bdd41e69e6b2096238aca04b1f0dcf1eef070f34b617709",
+    "dataset_versions": {
+      "ofac_cons": {
+        "version_hash": "e4a52a59fa6ed20cdc675ea4837b860825ec83d841862045a8aaf2569b22460b",
+        "record_count": 486,
+        "last_synced_at": "2026-12-20T13:28:00.000Z"
+      },
+      "ofac_sdn": {
+        "version_hash": "cd03dc08f99f903580930fb82ee142ff0ec9279a4fa85cc163bf5c5010db3228",
+        "record_count": 19635,
+        "last_synced_at": "2026-12-20T13:28:00.000Z"
+      },
+      "uk_fcdo_ofsi": {
+        "version_hash": "030c12f7c11056f961d13b039f7b5a2570bd9e13f6ba6c538b8fe3bb4e18007a",
+        "record_count": 6479,
+        "last_synced_at": "2026-12-20T13:28:00.000Z"
+      },
+      "un_sc": {
+        "version_hash": "0469c9fccb72ab53b9b5acb2197ca191f7e8d732295350ac7180391491c02538",
+        "record_count": 1008,
+        "last_synced_at": "2026-12-20T13:28:00.000Z"
+      },
+      "us_bis_csl": {
+        "version_hash": "1d9d39a495d8b1d6d42acf0f35bbc26d93aa6bc9331c342cac22510a6d02fba4",
+        "record_count": 6265,
+        "last_synced_at": "2026-12-20T13:28:00.000Z"
+      }
+    },
+    "match_count": 0,
+    "top_score": 0,
+    "decision": "clear",
+    "key_id": "local-sample-key",
+    "signature_ed25519_b64url": "XknZ6FMHJgTz_PSkX9AXEmG3H6-IoAb_Bvtt0twWYh-EqSFf30O3vNcoeM-rWuTrcKcmBE0blryW5UGBuZSEAA",
+    "jwks_url": "https://api.orbitechllc.com/.well-known/clear-screen-jwks.json"
+  }
+}
