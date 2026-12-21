@@ -7,8 +7,8 @@
   "websiteUrl": "https://api.orbitechllc.com/clear-screen",
   "vendor": {
     "name": "Orbitech LLC",
-    "url": "https://orbitechllc.com",
-    "legalUrl": "https://legal.orbitechllc.com",
+    "url": "https://api.orbitechllc.com",
+    "legalUrl": "https://api.orbitechllc.com/terms",
     "address": "1250 Western Blvd, Ste L2 #423, Jacksonville, NC 28546"
   },
   "remotes": [

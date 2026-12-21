@@ -6,7 +6,7 @@
     "description": "Deterministic multi-jurisdiction sanctions, denied-party & exclusions screening API + Streamable HTTP MCP server across US OFAC SDN/Consolidated, US Commerce BIS/DDTC CSL, UN Security Council, and UK FCDO/OFSI watchlists, with Ed25519 cryptographically signed compliance audit receipts.",
     "contact": {
       "name": "Orbitech LLC",
-      "url": "https://orbitechllc.com"
+      "url": "https://api.orbitechllc.com"
     }
   },
   "servers": [

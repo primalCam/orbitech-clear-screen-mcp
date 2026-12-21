@@ -1,6 +1,6 @@
 # ClearScreen MCP Server & API — Multi-Jurisdiction Sanctions & Watchlist Screening with Ed25519 Signed Audit Receipts
 
-**Screen people, companies, vessels, aircraft and crypto addresses against 5 live official government watchlists — US OFAC SDN, US OFAC Consolidated (non-SDN), US Commerce BIS / State DDTC Consolidated Screening List, UN Security Council, and UK FCDO / OFSI — and get explainable match scores plus a tamper-evident Ed25519 signed compliance receipt. Remote [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server and REST API by [Orbitech LLC](https://orbitechllc.com).**
+**Screen people, companies, vessels, aircraft and crypto addresses against 5 live official government watchlists — US OFAC SDN, US OFAC Consolidated (non-SDN), US Commerce BIS / State DDTC Consolidated Screening List, UN Security Council, and UK FCDO / OFSI — and get explainable match scores plus a tamper-evident Ed25519 signed compliance receipt. Remote [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server and REST API by Orbitech LLC.**
 
 [![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-6E56CF)](https://api.orbitechllc.com/mcp/clear-screen)
 [![Registry](https://img.shields.io/badge/MCP%20Registry-com.orbitechllc%2Fclear--screen-0A7EA4)](https://api.orbitechllc.com/.well-known/mcp/clear-screen.json)
@@ -15,9 +15,11 @@
 | 📄 OpenAPI 3.1 | https://api.orbitechllc.com/v1/clear-screen/openapi.json |
 | 🗂️ MCP `server.json` | https://api.orbitechllc.com/.well-known/mcp/clear-screen.json |
 | 🔑 Ed25519 public JWKS | https://api.orbitechllc.com/.well-known/clear-screen-jwks.json (`kid: orb-cs-ed25519-2026-12`) |
-| 🏢 Vendor | Orbitech LLC · https://orbitechllc.com |
+| 🏢 Vendor | Orbitech LLC · https://api.orbitechllc.com |
 
 ## Why ClearScreen
+
+- **OFAC SDN crypto wallet screening.** Pass `crypto_address` to run exact-match sanctioned-wallet checks for BTC, ETH, ERC-20, TRC-20, USDC, USDT, Base and Solana addresses against the digital currency addresses published on the OFAC SDN list (plus crypto addresses extracted from UN, BIS and UK entries) — useful for x402, DeFi and AI-agent treasury compliance. Keywords: OFAC wallet screening, wallet sanctions, sanctioned wallet address check, crypto sanctions screening.
 
 Onboarding a sanctioned customer, paying a denied party, or shipping to a listed vessel can trigger civil penalties, frozen funds, and regulator scrutiny. Compliance teams need screening that is **explainable** (why did this match?), **reproducible** (which list version was checked?), and **provable after the fact** (can an auditor confirm this screening happened and wasn't edited?).
 
@@ -290,7 +292,7 @@ Paid-only B2B infrastructure — no free tier, no subscription required. Pay onc
 | **Starter** | $29 one-time | 1,000 | $0.029 / screening | [Buy Starter →](https://buy.stripe.com/bJe3cvfcb8yZ8xQao46Vq06) |
 | **Pro** (most popular) | $99 one-time | 5,000 | $0.0198 / screening | [Buy Pro →](https://buy.stripe.com/28EeVd0hh2aBaFY7bS6Vq07) |
 | **Scale** (best value) | $299 one-time | 20,000 | $0.01495 / screening | [Buy Scale →](https://buy.stripe.com/6oU9AT5BB2aB6pI0Nu6Vq08) |
-| **Enterprise metered** | $0.03 / screening | Monthly Stripe Billing Meter | — | Contact Orbitech LLC via [orbitechllc.com](https://orbitechllc.com) |
+| **Enterprise metered** | $0.03 / screening | Monthly Stripe Billing Meter | — | Contact Orbitech LLC at alphaglobalmedia@gmail.com |
 
 `sanctions_screen`, `sanctions_verify_receipt` and `sanctions_sources` use 1 credit per call; `sanctions_batch_screen` uses 1 credit per entity screened. Details and docs: **https://api.orbitechllc.com/clear-screen**
 
@@ -320,7 +322,7 @@ ClearScreen is an automated screening aid. A match or potential match is not a l
 ## Support & contact
 
 **Orbitech LLC**
-Website: https://orbitechllc.com · Legal & support: https://legal.orbitechllc.com
+API & docs: https://api.orbitechllc.com · Privacy: https://api.orbitechllc.com/privacy · Terms: https://api.orbitechllc.com/terms · Email: alphaglobalmedia@gmail.com
 1250 Western Blvd, Ste L2 #423, Jacksonville, NC 28546, USA
 
 ## License
